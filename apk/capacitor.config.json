@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.alajwiba",
+  "appName": "Al-Ajwiba",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
